@@ -1,0 +1,233 @@
+body {
+    background-color: rgb(42, 49, 51);
+    font-family: Palatino, URW Palladio L, serif;
+    margin: 0;
+    padding: 0;
+    color: rgb(223, 220, 220)
+}
+.content {
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 50px;
+}
+img {
+    border: 6px solid rgb(41, 60, 129);
+    border-radius: 10px;
+}
+
+
+nav {
+    display: flex;
+    gap: 5px;
+    list-style: none;
+    background-color: rgb(41, 60, 129);
+    padding-top: 10px;
+    padding-bottom: 5px;
+    border-radius: 10px;
+    
+}
+
+nav a, footer a{
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 23px;
+    color:aliceblue;
+    
+}
+
+nav a:hover, footer a:hover {
+    color:rgb(210, 221, 230)
+}
+
+footer {
+    width: 100%;
+    background-color: rgb(41, 60, 129);
+    padding: 5px;
+    margin-top: 20px;
+}
+
+footer a {
+    max-height: 20px;
+    width: auto;
+}
+
+footer i {
+    font-size: 30px;
+}
+
+#home-img1 {
+    width: 400px;
+    float: right;
+}
+
+#home-img2 {
+    width: 200px;
+    float: left;
+}
+
+.content p {
+    font-size: 25px;
+}
+
+#copyright {
+    float: right;
+    margin-right: 10px;
+}
+/*Characters*/
+#character-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.character {
+    display: flex;
+    gap: 5px;
+    background-color: rgb(58, 81, 164);
+    border-radius: 15px;
+    max-width: 30%;
+    padding: 10px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.character h3 {
+    font-size: 25px;
+}
+
+.character p {
+    font-size: 18px;
+}
+
+.character:hover, .fa-x:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+.character img {
+    border-radius: 20px;
+    max-width: 200px;
+    height: auto;
+}
+
+
+
+
+.full-description {
+    background-color: #060e3568;
+    border-radius: 15px;
+    
+}
+
+.character:has(.full-description.active):hover {
+    transform: none;
+}
+
+.full-description img {
+    float: none;
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    height: auto;
+    max-width: 50%;
+}
+
+.inactive {
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+.full-info {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    background-color: blanchedalmond;
+    padding: 20px;
+    display:flex;
+    gap: 20px;
+    align-items: flex-start;
+    max-width: 900px;
+    width: 90%;
+    max-height: 80%;
+    overflow-y: scroll;
+}
+
+.fa-x {
+    float: right;
+}
+table, th, td {
+    border: 3px solid rgb(41, 60, 129);
+    border-collapse: collapse;
+    background-color: rgb(245, 245, 205);
+}
+
+tr, th, td {
+    padding: 7px;
+}
+hr {
+    width: 90%;
+    border-color: aliceblue;
+    border-width: 2px;
+}
+p {
+    font-size: 18px;
+}
+
+/*Anatomy Page*/
+.anatomy {
+    display: flex;
+    gap: 10px;
+    margin: 30px;
+}
+
+.anatomy img {
+    width: 50%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.anatomy p {
+    font-size: 25px;
+}
+
+/*Contact form*/
+
+#contact {
+    background-color: rgb(91, 99, 179);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, textarea {
+    width: 500px;
+    height: 30px;
+    margin-bottom: 10px;
+}
+
+#submit, button {
+    background-color: rgb(41, 60, 129);
+    color: aliceblue;
+    border: 2px solid;
+}
+
+button {
+    text-align: right;
+    margin-left: 20px;
+}
+
+#submit:hover, button:hover {
+    background-color: rgb(31, 45, 95);
+    color:rgb(210, 221, 230);
+    box-shadow: 5px 5px 3px rgba(35, 35, 35, 0.459);
+}
+
+/*Extras page*/
+
+.extra img {
+    max-width: 600px;
+    height: auto;
+    margin: 20px;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Character Gallery</title>
+         <link id="style" rel="stylesheet" href="css/style.css"></link>
+         <script src="https://kit.fontawesome.com/64f98c8be8.js" crossorigin="anonymous"></script>
+    </head>
+
+    <body>
+        <nav>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="kanedifol.html">Characters</a></li>
+            <li><a href="anatomy.html">Anatomy</a></li>
+            <li><a href="extras.html">Extras</a></li>
+            <button id="dark-mode" onclick="toggleMode()">Dark Mode</button>
+        </nav>
+        <div class="content">
+        <h1 id="top">Extra Content</h1>
+        <h2>Extra content tends to be cerated, and pieces are later put together to put a full idea together. This is info that hasn't exactly gotten that treatment yet.</h2>
+
+        <h2>Do you have any questions?</h2>
+        <form id="contact">
+            <label for="name">If you want to be named, let me know!</label><br>
+            <input id="name" type="text"><br>
+            <label for="question">Ask me anything you'd like!</label><br>
+            <textarea row="8" cols="50"type="text" id="question" required></textarea><br>
+            <input id="submit" type="submit" onclick="submitQuestion()">
+        </form>
+        <div class="extra">
+            <img src="images/full/extra/Characters.png">
+            <img src="images/full/extra/Gathering Space.png">
+            <img src="images/full/extra/Map.png">
+            <img src="images/full/extra/Traveler's Guide.png">
+            <img src="images/full/extra/Unexplored.png">
+        </div>
+    </div>
+
+        <footer>
+        <a href="#">Back to Top</a>
+        <div id="socials">
+            <a href="linkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="Instagram"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="Tumblr"><i class="fa-brands fa-square-tumblr"></i></a>
+
+            <div id="copyright">
+                <span><em>This site was created by Lyanis Barreto Mercado, using Visual Studio Code and hosted on GitHub. I created this site and the images. Social Media Logos have been imported from FontAwesome.</em></span>
+            </div>
+        </div>
+        </footer>
+        <script src="js/contact.js"></script>
+        <script src="js/darkmode.js"></script>
+    </body>
+</html>
