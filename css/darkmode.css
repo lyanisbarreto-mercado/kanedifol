@@ -144,7 +144,7 @@ footer i {
     left: 50%;
     transform: translate(-50%, -50%);
     z-index: 3;
-    background-color: blanchedalmond;
+    background-color: rgb(95, 132, 160);
     padding: 20px;
     display:flex;
     gap: 20px;
@@ -161,7 +161,7 @@ footer i {
 table, th, td {
     border: 3px solid rgb(41, 60, 129);
     border-collapse: collapse;
-    background-color: rgb(245, 245, 205);
+    background-color: rgb(102, 135, 160);
 }
 
 tr, th, td {
